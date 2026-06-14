@@ -1,6 +1,8 @@
 from PIL import Image
 import os
 
+import utils.transport
+import utils.session
 def get_alpha_bbox(im, threshold=15):
     if im.mode != 'RGBA':
         im = im.convert('RGBA')
